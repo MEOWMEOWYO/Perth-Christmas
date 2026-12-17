@@ -1,0 +1,32 @@
+h1 {
+background-color: white;
+color: LightSeaGreen;
+font-family : Ariel;
+font-size : 40px;
+font-weight : bold;
+text-align: center
+} 
+
+body{
+background-color:LightCyan;
+}
+
+p {
+color: LightSeaGreen;
+font-family : Geprgia;
+font-size : 30px;
+font-weight : Regular;
+text-align: center
+}
+
+ol {
+color: LightSeaGreen;
+font-family : Georgia;
+font-size : 25px;
+font-weight : Regular;
+text-align: center
+}
+
+img {
+vertical-align:middle;margin:5px 650px
+}
